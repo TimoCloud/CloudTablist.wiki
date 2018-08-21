@@ -35,7 +35,4 @@
 {maxPlayerCountProxy} **->** The maxPlayerCount of the proxy you are connected on.
 
 {maxPlayerCountGlobal} **->** The maxPlayerCount of the whole network.
-
-# Commands
-'/tablist' -> Reload the configuration. (**Permission**: cloudtablist.tablist.reload)
 ***
