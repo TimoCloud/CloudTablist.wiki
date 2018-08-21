@@ -1,6 +1,5 @@
-# 
 ***
-Avaiable Variables:
+# Avaiable Variables:
 {onlinePlayersCountServer} **->** The number of players of the server you are connected on.
 
 {onlinePlayersCountProxy} **->** The number of players of the proxyServer you are connected on.
@@ -40,6 +39,3 @@ Avaiable Variables:
 # Commands
 '/tablist' -> Reload the configuration. (**Permission**: cloudtablist.tablist.reload)
 ***
-45234
-23423
-42
