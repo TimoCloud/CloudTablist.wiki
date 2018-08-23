@@ -2,10 +2,8 @@ Welcome to the CloudTablist wiki!
 
 Here is an overview of the pages:
 
-1. Setup
+[1. Setup](https://github.com/TimoCloud/CloudTablist/wiki/1.-Setup)
 
-2. Header && Footer Variables
+[2. Header && Footer Variables](https://github.com/TimoCloud/CloudTablist/wiki/2.-Header-&&-Footer-Variables)
 
-3. Permissions
-
-
+[3. Permissions](https://github.com/TimoCloud/CloudTablist/wiki/3.-Permissions)
